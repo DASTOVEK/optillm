@@ -1,0 +1,16 @@
+name: optillm
+id: ari:cloud:compass:a5fd7e86-1037-4957-88e1-656b1179d617:component/30307f94-33fc-4613-b40d-651fee166c5e/05998246-9a9a-46cc-b19b-e5d51f04817d
+description: Optimizing inference proxy for LLMs
+configVersion: 1
+typeId: SERVICE
+fields:
+  tier: 4
+links:
+  - name: null
+    type: REPOSITORY
+    url: https://github.com/DASTOVEK/optillm
+relationships:
+  DEPENDS_ON: []
+labels:
+  - source:github
+customFields: null
